@@ -1,5 +1,14 @@
 ## How To Use
 
+| **Variable** | **Preview** |
+|-------------|-------------|
+| Setting 👾 Debug to true will show how the animations will look in the editor as well as the location the player will be at each point of the logic <br><br> 👾 Debug Preview will change the previewed animation based on what you select from the dropdown| ![GIF 1-6-2025 3-28-04 PM](https://github.com/user-attachments/assets/30ca2b38-fb4a-4d36-95d9-afcfb30d6ade) |
+| Sit Type consists of 2 options <br><br> - Use Timeline will smoothly move the character from start (standing) to the end (sitting) <br><br> - In Place will have the character sit down and stand up in one place | <p align="center"> ![image](https://github.com/user-attachments/assets/5cb2e66d-6610-4896-925a-5e6115d2cd45) |
+| Chair Mesh allows you to change the mesh used for the chair<br><br> If you leave it empty, you can have the character sit on the floor! | <p align="center"> ![image](https://github.com/user-attachments/assets/9ee32c6a-b847-4df3-9f94-31729d57531f)|
+
+
+
+
 
 
 ## Integration
