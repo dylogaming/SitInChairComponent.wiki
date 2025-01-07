@@ -27,34 +27,7 @@ If using timeline, then the player will smoothly move between the blue, red, & g
 
 
 
-## Integration
 
-Once you add the asset to your project, do the following:
-
-### 1. Add "Chair Component" to your character
-
-|![image](https://github.com/user-attachments/assets/953bf82c-bc5d-49f6-b893-cd49dd5efd91)|![image](https://github.com/user-attachments/assets/29ea5399-d558-4898-94f1-a207be3ff4e7)|
-|---|---|
-
-### 2. Copy inputs from BP_SitInChair_Player and paste them to your character's blueprint
-
-|![image](https://github.com/user-attachments/assets/ed5d32c1-8b8a-44a3-bbc1-9baafa5b5fac)|<img width="400" alt="COMBAT COMPONENT (1)" src="https://github.com/user-attachments/assets/33f30811-db5f-4e84-9c38-48ba71a3438a">|
-|---|---|
-
-### 3. Open the blue skeletons below and set each other for compatibility
-
-|![image](https://github.com/user-attachments/assets/8b67fc3f-8082-4b7a-a5f1-5cba82c4f595)|![image](https://github.com/user-attachments/assets/caea2b71-13a6-45f6-b72c-22d0a0e88683)|
-|---|---|
-
-![image](https://github.com/user-attachments/assets/92ebd1f2-7061-4a2c-a1a2-d881aff53789)
-
-#### 📝 Note 📝  
-
-Notice that SKEL_SitInChair_UE4 has 2 compatible skeletons because by default animations are set to the UE4 skeleton, but work with the asset's UE5 skeleton since it was added
-
-By adding the default Third Person Template skeleton (or whichever skeleton you're using with matching bones) you are now able to use the animations with your character without retargetting
-
-![image](https://github.com/user-attachments/assets/9edba9d3-711f-4bae-a4d6-0e4ac6ee8711)
 
 
 
