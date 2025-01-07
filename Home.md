@@ -1,5 +1,5 @@
 
-![ScreenShot00001](https://github.com/user-attachments/assets/73b70ae5-8dba-4d05-9b15-ee09a993303f)
+<img width="960" alt="1" src="https://github.com/user-attachments/assets/2a370707-ae2d-4e75-8c03-2e324902476f" />
 
 
 Welcome to the SitInChairComponent wiki!
