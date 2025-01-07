@@ -11,6 +11,7 @@
 |Timeline Stand Up Rate will change the rate at which the timeline & animation to stand up plays|<p align="center">![image](https://github.com/user-attachments/assets/990d769f-dcfa-4537-87ab-4d6ec39d9d6d)|
 |Animation Sit Down specifies the animation used when sitting down|<p align="center">![image](https://github.com/user-attachments/assets/02542320-fcfd-4c67-a20d-84f39c92531e)|
 |Animation Stand Up specifies the animation used when standing up|<p align="center">![image](https://github.com/user-attachments/assets/ee87ef9a-9437-4369-8417-67d9872b633f)|
+|Animation Sitting Loop specifies the looping animation used when sitting|<p align="center">![image](https://github.com/user-attachments/assets/3173bc75-4d0f-4766-8b95-c549af322b7a)|
 
 
 
